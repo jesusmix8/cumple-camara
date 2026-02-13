@@ -10,8 +10,9 @@ function App() {
 
   const start = () => {
     // Crear audio DESPUÉS del toque (clave iOS)
-    shutterSound.current = new Audio("/src/assets/shutter.mp3");
-    birthdaySound.current = new Audio("/src/assets/birthday.mp3");
+shutterSound.current = new Audio("/shutter.mp3");
+birthdaySound.current = new Audio("/birthday.mp3");
+
 
     shutterSound.current.volume = 1;
     birthdaySound.current.volume = 1;
@@ -53,7 +54,7 @@ function App() {
       {step <= 2 && (
        <>
     <img
-      src="/src/assets/camera.png"
+      src="/camera.png"
       className={`camera ${step >= 0 ? "camera-enter" : ""}`}
     />
     {step >= 1 && (
@@ -65,7 +66,7 @@ function App() {
 
       {step >= 3 && (
         <img
-          src="/src/assets/photo.jpg"
+          src="/photo.jpg"
           className={`photo ${step >= 3 ? "show" : ""}`}
         />
       )}
