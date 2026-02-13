@@ -23,7 +23,7 @@ birthdaySound.current = new Audio("/birthday.mp3");
   useEffect(() => {
     if (!started) return;
 
-    setTimeout(() => setStep(1), 2000);
+    setTimeout(() => setStep(1), 1000);
 
     setTimeout(() => {
       shutterSound.current.play();
