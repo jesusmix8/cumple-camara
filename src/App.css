@@ -1,0 +1,129 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background: black;
+  font-family: "Poppins", sans-serif;
+}
+
+.container {
+  width: 100vw;
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+/* CAMARA */
+.camera {
+  width: 220px;
+  margin-bottom: 20px;
+  opacity: 0;
+  transform: translateY(120px);
+}
+
+.camera-enter {
+  animation: slideUp .5s ease forwards;
+}
+
+@keyframes slideUp {
+  from {
+    opacity: 0;
+    transform: translateY(120px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* TEXTO INICIAL */
+.hint {
+  color: white;
+  font-size: 1.5rem;
+  opacity: 0;
+  animation: fadeIn 2s ease forwards;
+}
+
+/* FLASH */
+.flash {
+  position: fixed;
+  inset: 0;
+  background: white;
+  animation: flash 20s ease forwards;
+  z-index: 10;
+}
+
+@keyframes flash {
+  0%   { opacity: 1; }
+  50%  { opacity: 1; } /* se queda blanco */
+  100% { opacity: 0; }
+}
+
+@keyframes flash {
+  from { opacity: 1; }
+  to { opacity: 0; }
+}
+
+/* FOTO */
+.photo {
+  width: 320px;
+  opacity: 0;
+  transition: opacity 3s ease;
+}
+
+.photo.show {
+  opacity: 1;
+}
+
+.final-message {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-top: 25px;
+}
+
+
+.submessage {
+  margin-top: 10px;
+  color: #ddd;
+  font-size: 2.4rem;
+  opacity: 0;
+  animation: fadeUp 2s ease forwards;
+  animation-delay: 0.5s;
+}
+
+
+/* ANIMACIONES */
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+@keyframes fadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+
+
+
+
+.submessage {
+  margin-top: 10px;
+  color: #ddd;
+  font-size: 1.4rem;
+  opacity: 0;
+  animation: fadeUp 2s ease forwards;
+  animation-delay: 0.5s;
+}
